@@ -1,3 +1,3 @@
-* [UICompass](https://github.com/m1n1vv/UICompass/wiki/UICompass-RU) [[EN](https://github.com/m1n1vv/UICompass/wiki/UICompass-EN)]
- * [RoundCompassDirection](https://github.com/m1n1vv/UICompass/wiki/RoundCompassDirection-RU) [[EN](https://github.com/m1n1vv/UICompass/wiki/RoundCompassDirection-EN)]
+* [UICompass](UICompass-RU) [[EN](UICompass-EN)]
+  * [RoundCompassDirection](RoundCompassDirection-RU) [[EN](RoundCompassDirection-EN)]
 
