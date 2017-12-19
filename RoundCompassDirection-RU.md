@@ -1,3 +1,5 @@
+> Язык: **Русский**, [Английский](RoundCompassDirection-EN)
+
 Округляет направление до кратного UICOMPASS_STEP.
 
 ```pawn
