@@ -8,3 +8,9 @@
 Все направления кратные 15. Направление выводится с интервалом. Например при [41 - 47] выведет 45. Поддерживается только нечетное количество TD!
 
 Реализация TD на вашей стороне.
+
+***
+
+* [RoundCompassDirection](RoundCompassDirection-RU)
+* [CreateCompassString](CreateCompassString-RU)
+* [CompassHeadingNorth](CompassHeadingNorth-RU)
