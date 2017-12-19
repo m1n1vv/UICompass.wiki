@@ -12,3 +12,5 @@ RoundCompassDirection(Float:angle);
 
 * [CreateCompassString](CreateCompassString-EN): creates a line with the player's direction.
 * [CompassHeadingNorth](CompassHeadingNorth-EN): determines which of the TD will be displayed "N".
+
+> Also: [Directives](Directives-RU), [Example](Example-RU)
