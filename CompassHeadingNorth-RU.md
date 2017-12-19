@@ -12,3 +12,5 @@ CompassHeadingNorth(angle);
 
 * [RoundCompassDirection](RoundCompassDirection-RU): округляет направление до кратного UICOMPASS_STEP.
 * [CreateCompassString](CreateCompassString-RU): создает строку с направлением игрока.
+
+> Также: [Директивы](Directives-RU), [Пример](Example-RU)
