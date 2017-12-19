@@ -1,3 +1,5 @@
+> Language: [Russian](RoundCompassDirection-RU), **English**
+
 Rounds the direction to a multiple of UICOMPASS_STEP.
 
 ```pawn
