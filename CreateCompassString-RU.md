@@ -10,5 +10,5 @@ CreateCompassString(angle);
 
 ***
 
-* [RoundCompassDirection](RoundCompassDirection-RU)
-* [CompassHeadingNorth](CompassHeadingNorth-RU)
+* [RoundCompassDirection](RoundCompassDirection-RU): округляет направление до кратного UICOMPASS_STEP.
+* [CompassHeadingNorth](CompassHeadingNorth-RU): определяет, в каком из TD будет выведено "N".
