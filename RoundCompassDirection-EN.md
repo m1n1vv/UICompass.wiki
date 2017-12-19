@@ -6,4 +6,4 @@ Rounds the direction to a multiple of UICOMPASS_STEP.
 RoundCompassDirection(Float:angle);
 ```
 
-> * **Float:angle** - the current player's direction
+> **Float:angle** - the current player's direction
