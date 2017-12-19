@@ -7,3 +7,8 @@ CompassHeadingNorth(angle);
 ```
 
 * **Float:angle** - the player's direction, obtained from RoundCompassDirection
+
+***
+
+* [RoundCompassDirection](RoundCompassDirection-EN)
+* [CreateCompassString](CreateCompassString-EN)
