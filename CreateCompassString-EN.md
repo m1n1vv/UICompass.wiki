@@ -10,5 +10,5 @@ CreateCompassString(angle);
 
 ***
 
-* [RoundCompassDirection](RoundCompassDirection-EN)
-* [CompassHeadingNorth](CompassHeadingNorth-EN)
+* [RoundCompassDirection](RoundCompassDirection-EN):  rounds the direction to a multiple of UICOMPASS_STEP.
+* [CompassHeadingNorth](CompassHeadingNorth-EN): determines which of the TD will be displayed "N".
