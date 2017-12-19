@@ -6,4 +6,4 @@
 CreateCompassString(angle);
 ```
 
-> * **Float:angle** - направление игрока полученное из RoundCompassDirection
+* **Float:angle** - направление игрока полученное из RoundCompassDirection
