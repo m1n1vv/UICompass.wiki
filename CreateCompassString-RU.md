@@ -7,3 +7,8 @@ CreateCompassString(angle);
 ```
 
 * **Float:angle** - направление игрока полученное из RoundCompassDirection
+
+***
+
+* [RoundCompassDirection](RoundCompassDirection-RU)
+* [CompassHeadingNorth](CompassHeadingNorth-RU)
