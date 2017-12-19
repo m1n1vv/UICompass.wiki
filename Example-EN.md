@@ -70,3 +70,5 @@ public UICompassTimer(playerid)
     return 1;
 }
 ```
+
+> Also: [Directives](Directives-EN), **Example**
