@@ -6,4 +6,4 @@ Creates a line with the player's direction.
 CreateCompassString(angle);
 ```
 
-> * **Float:angle** - the player's direction, obtained from RoundCompassDirection
+* **Float:angle** - the player's direction, obtained from RoundCompassDirection
