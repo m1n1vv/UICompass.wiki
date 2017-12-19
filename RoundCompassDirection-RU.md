@@ -6,4 +6,4 @@
 RoundCompassDirection(Float:angle);
 ```
 
-> * **Float:angle** - нынешнее направление игрока
+* **Float:angle** - нынешнее направление игрока
