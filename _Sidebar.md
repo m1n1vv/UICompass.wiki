@@ -1,1 +1,1 @@
-[UICompass](https://github.com/m1n1vv/UICompass/wiki/UICompass) [[EN](https://github.com/m1n1vv/UICompass/wiki/UICompass-EN)]
+[UICompass](https://github.com/m1n1vv/UICompass/wiki/UICompass-RU) [[EN](https://github.com/m1n1vv/UICompass/wiki/UICompass-EN)]
