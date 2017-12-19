@@ -11,6 +11,6 @@
 
 ***
 
-* [RoundCompassDirection](RoundCompassDirection-RU)
-* [CreateCompassString](CreateCompassString-RU)
-* [CompassHeadingNorth](CompassHeadingNorth-RU)
+* [RoundCompassDirection](RoundCompassDirection-RU): округляет направление до кратного UICOMPASS_STEP.
+* [CreateCompassString](CreateCompassString-RU): создает строку с направлением игрока.
+* [CompassHeadingNorth](CompassHeadingNorth-RU): определяет, в каком из TD будет выведено "N".
