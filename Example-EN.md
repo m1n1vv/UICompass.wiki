@@ -44,7 +44,7 @@ public UICompassTimer(playerid)
     PlayerTextDrawSetString(playerid, td_uicompass[playerid][5], CreateCompassString(result + step_2));
     PlayerTextDrawSetString(playerid, td_uicompass[playerid][6], CreateCompassString(result + step_3));
 
-    //Installed all the TD the original color (Ready to listen some proposals for simplify)
+    //Installed all the TD the original color
     PlayerTextDrawColor(playerid, td_uicompass[playerid][0], 0xFFFFFFFF);
     PlayerTextDrawShow(playerid, td_uicompass[playerid][0]);
     PlayerTextDrawColor(playerid, td_uicompass[playerid][1], 0xFFFFFFFF);
