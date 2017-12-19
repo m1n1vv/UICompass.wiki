@@ -10,6 +10,6 @@ The implementation of the TD on your side.
 
 ***
 
-* [RoundCompassDirection](RoundCompassDirection-RU):  rounds the direction to a multiple of UICOMPASS_STEP.
-* [CreateCompassString](CreateCompassString-RU): creates a line with the player's direction.
-* [CompassHeadingNorth](CompassHeadingNorth-RU): determines which of the TD will be displayed "N".
+* [RoundCompassDirection](RoundCompassDirection-EN):  rounds the direction to a multiple of UICOMPASS_STEP.
+* [CreateCompassString](CreateCompassString-EN): creates a line with the player's direction.
+* [CompassHeadingNorth](CompassHeadingNorth-EN): determines which of the TD will be displayed "N".
