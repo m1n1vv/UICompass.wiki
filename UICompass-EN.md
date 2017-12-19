@@ -1,5 +1,6 @@
 > Language: [Russian](UICompass-RU),  **English**
 
+![Image alt](http://tscars.narod.ru/p-w/new/N.png)
 
 This include designed to implement the compass in PUBG-style. It displays the current direction including the three previous directions and subsequent direstion.
 
