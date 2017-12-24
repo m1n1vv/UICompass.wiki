@@ -1,6 +1,6 @@
-### UICompass v0.6
+### UICompass v0.7
 
-<img width="700" src="http://tscars.narod.ru/p-w/new/N.png">
+<img width="700" src="http://tscars.narod.ru/p-w/new/N1.png">
 
 * [UICompass [RU]](https://github.com/m1n1vv/UICompass/wiki/UICompass-RU)
 * [UICompass [EN]](https://github.com/m1n1vv/UICompass/wiki/UICompass-EN)
