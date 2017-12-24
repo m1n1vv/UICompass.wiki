@@ -1,12 +1,13 @@
 > Language: [Russian](RoundCompassDirection-RU), **English**
 
-Rounds the direction to a multiple of UICOMPASS_STEP.
+Rounds the direction to a multiple of 'round'.
 
 ```pawn
 RoundCompassDirection(Float:angle);
 ```
 
 * **Float:angle** - the current player's direction
+* **round** - makes the number multiply to the specified value
 
 ***
 
