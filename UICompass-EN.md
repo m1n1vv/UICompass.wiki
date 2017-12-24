@@ -4,7 +4,7 @@
 
 This include designed to implement the compass in PUBG-style. It displays the current direction including the three previous directions and subsequent direstion.
 
-All directions are multiples of 15. The direction is displayed with the interval. For example, in [41 - 47] will bring 45. Only supported with odd number of TD!
+All locations in a scale are multiple to the maximum step of the MAX_UICOMPASS_STEP. The direction is displayed with the interval. For example, in [41 - 47] will bring 45. Only supported with odd number of TD!
 
 The implementation of the TD on your side.
 
