@@ -7,7 +7,7 @@ CreateCompassString(angle, round);
 ```
 
 * **angle** - направление игрока полученное из RoundCompassDirection
-* **round** - makes the number multiply to the specified value
+* **round** - делает число кратным указанному значению
 
 ***
 
