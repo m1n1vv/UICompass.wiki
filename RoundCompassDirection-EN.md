@@ -3,7 +3,7 @@
 Rounds the direction to a multiple of 'round'.
 
 ```pawn
-RoundCompassDirection(Float:angle);
+RoundCompassDirection(Float:angle, round);
 ```
 
 * **Float:angle** - the current player's direction
