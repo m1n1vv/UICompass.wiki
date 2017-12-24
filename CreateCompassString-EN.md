@@ -3,10 +3,11 @@
 Creates a line with the player's direction.
 
 ```pawn
-CreateCompassString(angle);
+CreateCompassString(angle, round);
 ```
 
-* **Float:angle** - the player's direction, obtained from RoundCompassDirection
+* **angle** - the player's direction, obtained from RoundCompassDirection
+* **round** - makes the number multiply to the specified value
 
 ***
 
