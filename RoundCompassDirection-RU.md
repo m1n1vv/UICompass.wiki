@@ -3,7 +3,7 @@
 Округляет направление до кратного round.
 
 ```pawn
-RoundCompassDirection(Float:angle);
+RoundCompassDirection(Float:angle, round);
 ```
 
 * **Float:angle** - нынешнее направление игрока
