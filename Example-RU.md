@@ -20,13 +20,17 @@ public UICompassTimer(playerid)
     static
         north,
         result,
+        direction,
         Float:angle;
 
     //Узнаем направление игрока
     GetPlayerFacingAngle(playerid, angle);
 
-    //Получаем направление кратное UICOMPASS_STEP
+    //Получаем максимальный шаг компаса
     result = RoundCompassDirection(angle);
+
+    //Получаем минимальный шаг компаса
+    direction = RoundCompassDirection(angle, MIN_UICOMPASS_STEP);
 
     //Узнаем, в каком TD будет выведено "N"
     north = CompassHeadingNorth(result);
@@ -43,6 +47,9 @@ public UICompassTimer(playerid)
     PlayerTextDrawSetString(playerid, td_uicompass[playerid][4], CreateCompassString(result + step_1));
     PlayerTextDrawSetString(playerid, td_uicompass[playerid][5], CreateCompassString(result + step_2));
     PlayerTextDrawSetString(playerid, td_uicompass[playerid][6], CreateCompassString(result + step_3));
+
+    //Выводим направление кратное минимальному шагу
+    PlayerTextDrawSetString(playerid, td__compass_dir[playerid], CreateCompassString(direction, MIN_UICOMPASS_STEP));
 
     //Устанавливаем всем TD изначальный цвет
     PlayerTextDrawColor(playerid, td_uicompass[playerid][0], 0xFFFFFFFF);
