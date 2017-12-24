@@ -3,10 +3,11 @@
 Создает строку с направлением игрока.
 
 ```pawn
-CreateCompassString(angle);
+CreateCompassString(angle, round);
 ```
 
-* **Float:angle** - направление игрока полученное из RoundCompassDirection
+* **angle** - направление игрока полученное из RoundCompassDirection
+* **round** - makes the number multiply to the specified value
 
 ***
 
