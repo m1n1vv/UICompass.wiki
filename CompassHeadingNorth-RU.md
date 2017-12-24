@@ -6,7 +6,7 @@
 CompassHeadingNorth(angle);
 ```
 
-* **Float:angle** - направление игрока полученное из RoundCompassDirection
+* **angle** - направление игрока полученное из RoundCompassDirection
 
 ***
 
