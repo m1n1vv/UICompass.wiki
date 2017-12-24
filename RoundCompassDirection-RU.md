@@ -1,12 +1,13 @@
 > Язык: **Русский**, [Английский](RoundCompassDirection-EN)
 
-Округляет направление до кратного UICOMPASS_STEP.
+Округляет направление до кратного round.
 
 ```pawn
 RoundCompassDirection(Float:angle);
 ```
 
 * **Float:angle** - нынешнее направление игрока
+* **round** - делает число кратным указанному значению
 
 ***
 
