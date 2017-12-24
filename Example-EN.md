@@ -20,13 +20,17 @@ public UICompassTimer(playerid)
     static
         north,
         result,
+        direction,
         Float:angle;
 
     //Find out the player's direction
     GetPlayerFacingAngle(playerid, angle);
 
-    //Get the direction of fold UICOMPASS_STEP
+    //Get the maximum step of the compass
     result = RoundCompassDirection(angle);
+
+    //Get the minimum step of the compass
+    direction = RoundCompassDirection(angle, MIN_UICOMPASS_STEP);
 
     //Find out what TD will be displayed "N"
     north = CompassHeadingNorth(result);
@@ -43,6 +47,9 @@ public UICompassTimer(playerid)
     PlayerTextDrawSetString(playerid, td_uicompass[playerid][4], CreateCompassString(result + step_1));
     PlayerTextDrawSetString(playerid, td_uicompass[playerid][5], CreateCompassString(result + step_2));
     PlayerTextDrawSetString(playerid, td_uicompass[playerid][6], CreateCompassString(result + step_3));
+
+    //Print direction which is multiply to the minimum step
+    PlayerTextDrawSetString(playerid, td__compass_dir[playerid], CreateCompassString(direction, MIN_UICOMPASS_STEP));
 
     //Installed all the TD the original color
     PlayerTextDrawColor(playerid, td_uicompass[playerid][0], 0xFFFFFFFF);
