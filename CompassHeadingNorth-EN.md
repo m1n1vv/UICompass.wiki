@@ -6,7 +6,7 @@ Determines which of the TD will be displayed "N".
 CompassHeadingNorth(angle);
 ```
 
-* **Float:angle** - the player's direction, obtained from RoundCompassDirection
+* **angle** - the player's direction, obtained from RoundCompassDirection
 
 ***
 
