@@ -1,8 +1,9 @@
 > Language: [Russian](Directives-RU),  **English**
 
-| Directives | Description | 
-| ------------- |------------------|
-| MAX_UICOMPASS_TD | The amount of TD that will be used in Your compass. Default value: 7. |
-| UICOMPASS_STEP | The minimum step in degrees. The default value is 15. |
+| Directives | Default | Description | 
+| ------------- |------------------|------------------|
+| MAX_UICOMPASS_TD | 7 | The amount of TD that will be used in Your compass |
+| MIN_UICOMPASS_STEP | 5 | The minimum step of the compass |
+| MAX_UICOMPASS_STEP | 15 | The maximum step of the compass |
 
 > Also: **Directives**, [Example](Example-EN)
