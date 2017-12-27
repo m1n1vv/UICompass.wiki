@@ -13,9 +13,9 @@ forward UICompassTimer(playerid);
 public UICompassTimer(playerid)
 {
     static const
-        step_1 = UICOMPASS_STEP * 1,
-        step_2 = UICOMPASS_STEP * 2,
-        step_3 = UICOMPASS_STEP * 3;
+        step_1 = MAX_UICOMPASS_STEP * 1,
+        step_2 = MAX_UICOMPASS_STEP * 2,
+        step_3 = MAX_UICOMPASS_STEP * 3;
         
     static
         north,
